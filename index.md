@@ -4,7 +4,7 @@
 
 *I'm into retrocomputing - primarily with Apple II 8-bit machines.*
 
-[ol.sc@web.de](mailto:ol.sc@web.de)
+[mail@a2retro.de](mailto:mail@a2retro.de)
 
 https://github.com/oliverschmidt/
 
